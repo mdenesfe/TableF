@@ -61,7 +61,7 @@ All screenshots use a fictional store database; none of the data is real.
 
 | Platform | Download |
 | --- | --- |
-| macOS 13+ (Apple silicon & Intel) | [TableF-macos-universal.dmg](https://github.com/mdenesfe/TableF/releases/download/v0.1.3/TableF-macos-universal.dmg) (installer) · [.zip](https://github.com/mdenesfe/TableF/releases/download/v0.1.3/TableF-macos-universal.zip) |
+| macOS 13+ (Apple silicon & Intel) | [TableF-macos-universal.dmg](https://github.com/mdenesfe/TableF/releases/download/mac-latest/TableF-macos-universal.dmg) (installer) · [.zip](https://github.com/mdenesfe/TableF/releases/download/mac-latest/TableF-macos-universal.zip) |
 | Windows 10/11 (x64) | [TableF-windows-amd64.zip](https://github.com/mdenesfe/TableF/releases/latest/download/TableF-windows-amd64.zip) |
 
 All versions and release notes are on the [releases page](https://github.com/mdenesfe/TableF/releases).
