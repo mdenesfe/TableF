@@ -90,6 +90,9 @@ The Windows release build is produced by `.github/workflows/release.yml` when
 a `v*` tag is pushed. The macOS release is signed and notarized on a Mac that
 holds the Developer ID certificate, with `scripts/release-mac.sh` (it needs
 notarytool credentials saved with `xcrun notarytool store-credentials`).
+The Windows exe is signed the same way, on a PC that holds a code-signing
+certificate, with `scripts/release-windows.ps1 -Tag vX.Y.Z`: it downloads the
+build CI attached to the release, signs it and replaces the zip on the release.
 
 DuckDB embeds a C++ library and is only included in cgo builds. Cross-compiling
 for Windows from macOS without a mingw toolchain (`CGO_ENABLED=0`) leaves it
