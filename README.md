@@ -69,11 +69,12 @@ All versions and release notes are on the [releases page](https://github.com/mde
 - **macOS:** open the DMG and drag TableF to Applications. The app and the
   installer are signed with a Developer ID and notarized by Apple, so they
   open without warnings.
-- **Windows:** unzip and run `TableF.exe`; there is nothing to install, and
-  TableF updates itself from then on. The exe isn't code-signed yet (signing
-  with `scripts/release-windows.ps1` starts once a certificate is in place),
-  so Windows SmartScreen may say *"Windows protected your PC"*: choose
-  **More info → Run anyway**.
+- **Windows:** unzip and run `TableF.exe`; there is nothing to install.
+  TableF adds itself to the Start menu on its first run (delete the shortcut
+  if you don't want it) and updates itself from then on. The exe isn't
+  code-signed yet (signing with `scripts/release-windows.ps1` starts once a
+  certificate is in place), so Windows SmartScreen may say *"Windows protected
+  your PC"*: choose **More info → Run anyway**.
 
 Linux users can build from source (below) or run the web version.
 
