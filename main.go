@@ -19,6 +19,7 @@ import (
 
 	"github.com/mdenesfe/TableF/internal/core"
 	_ "github.com/mdenesfe/TableF/internal/engines"
+	"github.com/mdenesfe/TableF/internal/startmenu"
 	"github.com/mdenesfe/TableF/internal/ui"
 )
 
@@ -113,6 +114,14 @@ func main() {
 			desktop.ctx = ctx
 			updater.startup(ctx)
 			manageWindowChrome(ctx)
+			// Not for `wails dev`, whose exe is a throwaway build.
+			if runtime.Environment(ctx).BuildType == "production" {
+				go func() {
+					if err := startmenu.Ensure(filepath.Dir(storePath)); err != nil {
+						log.Printf("adding TableF to the Start menu: %v", err)
+					}
+				}()
+			}
 		},
 		OnShutdown: func(context.Context) { svc.Shutdown() },
 		Bind:       []any{svc, desktop, updater},
